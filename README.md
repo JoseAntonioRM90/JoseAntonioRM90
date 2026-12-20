@@ -1,28 +1,21 @@
-José Antonio Rodríguez
+# José Antonio Rodríguez
 
-B2B technology sales & business development · Mexico City, Mexico · LinkedIn
+**B2B technology sales & business development** · Mexico City, Mexico · [LinkedIn](https://www.linkedin.com/in/josearm/)
 
 I help organizations choose drone systems and train the people who fly them. As a commercial manager, certified drone pilot and instructor, I get to see a buying decision from both sides of the table and out in the field.
 
-From sales to field operations
+## From sales to field operations
 
-Since 2020, I’ve led commercial work at DronesMx and Drone Academy. I’ve worked on technology projects worth up to MXN 1.5 million and helped teams in construction, agriculture and security plan how to use drones.
+Since 2020, I’ve led commercial work at DronesMx and Drone Academy. I’ve worked on technology projects worth up to **MXN 1.5 million** and helped teams in construction, agriculture and security plan how to use drones.
 
-One question I ask early is what will the operator need to do on day one? For a team learning thermal inspection, that question shapes the choice of sensor, the flight exercises and the training plan.
+One question I ask early is **what will the operator need to do on day one?** For a team learning thermal inspection, that question shapes the choice of sensor, the flight exercises and the training plan.
 
-Projects in progress
+## Projects in progress
 
-Project
-
-What I’m working on
-
-Mall IQ
-
-Defining what shopping center managers, tenants and visitors each need from a digital directory, including how visitors can find places without sharing their location.
-
-AI agent workflows
-
-Designing review steps that let a person check a proposed action, decide whether it can proceed and review the outcome.
+| Project | What I’m working on |
+| --- | --- |
+| **Mall IQ** | Defining what shopping center managers, tenants and visitors each need from a digital directory, including how visitors can find places without sharing their location. |
+| **AI agent workflows** | Designing review steps that let a person check a proposed action, decide whether it can proceed and review the outcome. |
 
 <details>
 <summary><strong>En español</strong></summary>
@@ -33,4 +26,4 @@ En mis proyectos digitales aplico esa misma experiencia. En Mall IQ defino cómo
 
 </details>
 
-Let’s connect on LinkedIn
+[Let’s connect on LinkedIn](https://www.linkedin.com/in/josearm/)
