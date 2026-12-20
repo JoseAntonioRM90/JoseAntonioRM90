@@ -20,11 +20,8 @@ For a team learning thermal inspection, the answer shapes which sensor I recomme
 
 ## Technology experience
 
-**[LenteDrone Atlas · Explore the interactive case study](https://joseantoniorm90.github.io/lentedrone-atlas/#en)**  
-As part of a two-person team, I helped propose and deliver a web portal for a hospital construction project. I worked on the sales proposal, drone survey, image processing and web integration. The 2026 reconstruction brings together 360° views, a 3D model, an orthomosaic, a point cloud and selected HVAC drawings.
-
-**4Dside · Construction SaaS**  
-I helped develop 4Dside, a SaaS platform for tracking construction progress. It brought site photos, videos, maps and construction drawings together so teams could compare work on the ground with the plans.
+**[LenteDrone 4D Side · Construction SaaS and interactive case study](https://joseantoniorm90.github.io/lentedrone-4d-side/#en)**  
+I helped develop 4D Side, a platform that brought site photos, videos, maps and drawings together so construction teams could compare progress with the plans. On a two-person team, I worked on the sales proposal, drone survey, image processing and web integration for a hospital project. The 2026 reconstruction includes 360° views, a 3D model, an orthomosaic, a point cloud and selected HVAC drawings.
 
 **Tecnológico de Monterrey · Immersive learning**  
 I participated in the first class held in Tecnológico de Monterrey’s metaverse. In the Tec Virtual Campus classroom, we viewed 3D models and point clouds on shared screens.
@@ -45,8 +42,7 @@ Soy gerente comercial, piloto e instructor certificado de drones. Desde 2020 dir
 
 Al preparar una propuesta, empiezo por entender qué necesita hacer el operador en su primer día. En una inspección térmica, por ejemplo, esa respuesta guía la elección del sensor y el diseño de las prácticas de vuelo.
 
-- **[LenteDrone Atlas · Explorar el caso interactivo](https://joseantoniorm90.github.io/lentedrone-atlas/)** · En un equipo de dos personas, participé en la propuesta comercial, el levantamiento con dron, el procesamiento de imágenes y la integración de un portal para una obra hospitalaria. La reconstrucción de 2026 reúne vistas de 360°, un modelo 3D, un ortomosaico, una nube de puntos y planos de climatización.
-- **4Dside · SaaS para construcción** · Formé parte del equipo que desarrolló 4Dside. La plataforma reunía fotografías, videos, mapas y planos para que los equipos pudieran comparar el avance de la obra con lo proyectado.
+- **[LenteDrone 4D Side · SaaS para construcción y caso interactivo](https://joseantoniorm90.github.io/lentedrone-4d-side/)** · Participé en el desarrollo de 4D Side, una plataforma que reunía fotos, videos, mapas y planos para comparar el avance de obra con lo proyectado. En un equipo de dos personas, trabajé en la propuesta comercial, el levantamiento con dron, el procesamiento de imágenes y la integración web para una obra hospitalaria. La reconstrucción de 2026 incluye vistas de 360°, un modelo 3D, un ortomosaico, una nube de puntos y planos de climatización.
 - **Tecnológico de Monterrey · Educación inmersiva** · Participé en la primera clase impartida en el metaverso del Tec de Monterrey. En el aula del Tec Virtual Campus vimos modelos 3D y nubes de puntos en pantallas compartidas.
 - **Agentes de IA** · Diseño procesos para revisar acciones, autorizar su ejecución y documentar los resultados.
 
