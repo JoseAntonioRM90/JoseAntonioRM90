@@ -1,29 +1,47 @@
-# José Antonio Rodríguez
+![José Antonio Rodríguez — Business Development · B2B Technology Sales · Mexico City](assets/header.svg)
 
-**B2B technology sales & business development** · Mexico City, Mexico · [LinkedIn](https://www.linkedin.com/in/josearm/)
+[![Connect on LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/josearm/)
 
-I help organizations choose drone systems and train the people who fly them. As a commercial manager, certified drone pilot and instructor, I get to see a buying decision from both sides of the table and out in the field.
+[Commercial experience](#commercial-experience) · [Current projects](#current-projects) · [En español](#en-español)
 
-## From sales to field operations
+I help organizations choose drone systems and train the people who fly them. As a commercial manager, certified drone pilot and instructor, I start with a question that matters to both the buyer and the crew.
 
-Since 2020, I’ve led commercial work at DronesMx and Drone Academy. I’ve worked on technology projects worth up to **MXN 1.5 million** and helped teams in construction, agriculture and security plan how to use drones.
+> **What will the operator need to do on day one?**
 
-One question I ask early is **what will the operator need to do on day one?** For a team learning thermal inspection, that question shapes the choice of sensor, the flight exercises and the training plan.
+For a team learning thermal inspection, the answer shapes which sensor I recommend, the flight exercises I design and how we assess whether the crew is ready.
 
-## Projects in progress
+## Commercial experience
 
-| Project | What I’m working on |
-| --- | --- |
-| **Mall IQ** | Defining what shopping center managers, tenants and visitors each need from a digital directory, including how visitors can find places without sharing their location. |
-| **AI agent workflows** | Designing review steps that let a person check a proposed action, decide whether it can proceed and review the outcome. |
+| | |
+|---|---|
+| **Up to MXN 1.5 million** | Value of individual technology projects I’ve worked on across my commercial career. |
+| **Since 2020** | Leading sales at DronesMx and Drone Academy, from customer discovery and negotiation to operator training. |
+| **Channel sales** | Worked with distributors, systems integrators and end customers on Zebra and Honeywell solutions for warehouse operations. |
+
+## Current projects
+
+**Mall IQ · Product development**  
+How can a visitor find a store without sharing their location? I’m defining navigation options for visitors and deciding which information mall managers and individual retailers should maintain.
+
+**AI agent workflows · Design phase**  
+I’m mapping out which actions need human approval, what reviewers should see before deciding and how to record the outcome for later review.
+
+### Tools I use
+
+![Sales CRM — HubSpot and Kommo](assets/crm.svg) ![Drone operations — DJI FlightHub](assets/ops.svg) ![Product development — Cursor and GitHub](assets/dev.svg)
+
+## En español
 
 <details>
-<summary><strong>En español</strong></summary>
+<summary><strong>Experiencia comercial y proyectos en desarrollo</strong></summary>
 
-Dirijo el área comercial de DronesMx y Drone Academy. Como piloto e instructor de drones, acompaño a los clientes desde la selección del equipo hasta la capacitación de sus operadores.
+Soy gerente comercial, piloto e instructor certificado de drones. Desde 2020 dirijo las ventas de DronesMx y Drone Academy. He participado en proyectos tecnológicos de hasta **1.5 millones de pesos mexicanos** y trabajado con distribuidores, integradores y clientes finales.
 
-En mis proyectos digitales aplico esa misma experiencia. En Mall IQ defino cómo orientar a los visitantes que prefieren mantener privada su ubicación. También diseño procesos para que las personas puedan revisar y autorizar acciones propuestas por agentes de IA.
+Al preparar una propuesta, empiezo por entender qué necesita hacer el operador en su primer día. En una inspección térmica, por ejemplo, esa respuesta guía la elección del sensor y el diseño de las prácticas de vuelo.
+
+- **Mall IQ** · Defino cómo orientar a quienes prefieren mantener privada su ubicación y qué información le corresponde actualizar a la plaza y a cada local.
+- **Agentes de IA** · Diseño procesos para revisar acciones, autorizar su ejecución y documentar los resultados.
 
 </details>
 
-[Let’s connect on LinkedIn](https://www.linkedin.com/in/josearm/)
+[Conversemos en LinkedIn →](https://www.linkedin.com/in/josearm/)
