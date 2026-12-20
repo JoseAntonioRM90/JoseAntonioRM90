@@ -14,7 +14,7 @@ For a team learning thermal inspection, the answer shapes which sensor I recomme
 
 | | |
 |---|---|
-| **Up to MXN 1.5 million** | Value of individual technology projects I’ve worked on across my commercial career. |
+| **Consultative sales** | I work with customers to define operational needs, select equipment and plan training for their teams. |
 | **Since 2020** | Leading sales at DronesMx and Drone Academy, from customer discovery and negotiation to operator training. |
 | **Channel sales** | Worked with distributors, systems integrators and end customers on Zebra and Honeywell solutions for warehouse operations. |
 
@@ -38,7 +38,7 @@ I’m mapping out which actions need human approval, what reviewers should see b
 <details>
 <summary><strong>Experiencia comercial y tecnológica</strong></summary>
 
-Soy gerente comercial, piloto e instructor certificado de drones. Desde 2020 dirijo las ventas de DronesMx y Drone Academy. He participado en proyectos tecnológicos de hasta **1.5 millones de pesos mexicanos** y trabajado con distribuidores, integradores y clientes finales.
+Soy gerente comercial, piloto e instructor certificado de drones. Desde 2020 dirijo las ventas de DronesMx y Drone Academy. He trabajado en proyectos tecnológicos con distribuidores, integradores y clientes finales.
 
 Al preparar una propuesta, empiezo por entender qué necesita hacer el operador en su primer día. En una inspección térmica, por ejemplo, esa respuesta guía la elección del sensor y el diseño de las prácticas de vuelo.
 
